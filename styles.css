@@ -1,0 +1,277 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    
+
+}
+
+body{
+    background-color:#f8f9fa ;
+    color:#333;
+    line-height: 1.5;
+
+}
+img{
+    border-radius: 50%;
+    max-width: 100%
+    
+}
+a {
+    text-decoration: none;
+}
+a:focus, button:focus {
+  outline: 2px solid #077e0b;
+  outline-offset: 4px;
+}
+
+.container{
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    
+}
+.btn{
+    background-color: #077e0b;
+    
+    color:white;
+    padding:  10px  20px;
+    border-radius: 10px;
+    margin-top:  30px;
+    
+    
+
+}
+.cabecalho{
+    background-color: rgb(29, 136, 2);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1) ;
+    position: fixed;
+    top:0;
+    z-index: 5;
+    padding: 15px 0;
+    width: 100%;
+}
+
+
+.navegacao{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.logo{
+
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #eaf5ea;
+    
+}
+.menu{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.menu a{
+
+color: #eaf5ea;
+font-weight: bold;
+transition: color 0.3s ease;
+}
+.menu a:hover{
+    color: #087016;
+}
+  
+section{
+    padding: 50px  0;
+
+}
+.destaque{
+    padding-top: 150px;
+    background-color: #e5f3eb; 
+    display: flex;
+
+}
+.destaque .container{
+    display: flex;
+    align-items: center;
+
+}
+.servicos{
+    padding-top: 150px;
+    background-color: #eaf5ea;
+    text-align: center;
+    z-index: 10  ;
+    
+}
+
+#container{ 
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-top: 150px 10;
+    padding: 50px 10px 0px 10px;
+}
+#servicos .cards{
+    display: flex;
+    gap: 20px;    
+    justify-content: space-between;
+
+}
+#servicos .card{
+    padding: 50px 0;
+    background-color: #eaf5ea;
+    text-align: center;
+    z-index: 1
+}
+#servicos .card:hover{
+    transform: translateY(-10px);
+}
+#servicos .icone{
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+#servicos h2{
+    
+    margin-bottom: 10px;
+}
+#servicos p{
+    color: #555;
+}
+.clientes{
+    padding: 100px 0;
+    background-color: #f8f9fa;
+    text-align: center;
+    z-index: 10  ;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+
+
+}
+.clientes img{
+    border-radius: 5%;
+    max-width: 100%
+    
+}
+img{
+    border-radius: 50%;
+    max-width: 100%
+    
+}
+.clientes .container{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    image-rendering: optimizeQuality;
+    bottom: 20px;
+    
+}
+.clientes .card{
+    padding: 100px 0;
+    background-color: #f8f9fa;
+    text-align: center;
+    z-index: 1
+}
+#clientes .cards{
+    display: flex;
+    gap: 1px;   
+    column-gap: 20px; 
+    justify-content: space-between;
+    image-rendering: optimizeQuality;
+
+}
+#clientes .card{
+   padding: 100px 0;
+    background-color: #f8f9fa;
+    text-align: center;
+    z-index: 1  
+
+}
+#clientes .card:hover{
+    transform: translateY(-10px);
+}
+#clientes .icone{
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+#clientes h2{
+    margin-bottom: 20px;
+    padding-top: 100px;
+}
+.rodape{
+    
+    background-color: #077e0b;
+    position: sticky;
+    width: 100%;
+    max-width: 100%;
+    bottom: 0;
+    color: #eaf5ea;
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: 50px;
+}
+.rodape p{
+    margin: 0;
+    font-size: 0.9rem;
+    z-index: 5;
+
+}
+@media screen and (max-width: 768px) {
+    .destaque{
+        flex-direction: column;
+        text-align: center;
+    }
+    .destaque .container{
+        flex-direction: column;
+    }
+    .menu{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .servicos .cards{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .clientes .container{
+        flex-direction: column;
+        gap: 20px;
+    }
+}   
+.separador{
+    width: 2px;
+    height: 50px;
+    background-color: #eaf5ea;
+    margin: 0 20px;
+    }
+
+@media screen and (max-width: 480px) {
+  .card {
+    padding: 30px 10px;
+  }
+  .menu a {
+    font-size: 1rem;
+  }
+  .btn {
+    font-size: 1rem;
+    width: 100%;
+  }
+  .logo {
+    text-align: center;
+  }
+}
+@media screen and (max-width: 480px) {
+  .card {
+    padding: 30px 10px;
+  }
+  .menu a {
+    font-size: 1rem;
+  }
+  .btn {
+    font-size: 1rem;
+    width: 100%;
+  }
+  .logo {
+    text-align: center;
+    font-size: 1.2rem;
+  }
+}
